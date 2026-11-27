@@ -7,10 +7,6 @@
 - 💞️ I’m Looking To Collaborate On Frontend & Backend Projects 
 - 📫 How To reach Me... Via Linkedin : https://www.linkedin.com/in/babar-ali2/
 
-## GitHub Activity
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/BabarDeveloper)
-
 <!--
 **BabarDeveloper/BabarDeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
